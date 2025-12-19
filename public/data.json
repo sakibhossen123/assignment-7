@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User unable to login with valid credentials",
+    "customer": "Acme Corp",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-01T09:15:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment gateway error",
+    "description": "Transactions failing intermittently on checkout",
+    "customer": "BrightMart",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-09-02T14:22:00Z"
+  },
+  {
+    "id": 3,
+    "title": "UI alignment bug",
+    "description": "Header navigation overlaps on mobile view",
+    "customer": "TechNova",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-03T11:05:00Z"
+  },
+  {
+    "id": 4,
+    "title": "API timeout",
+    "description": "Search API taking longer than expected to respond",
+    "customer": "NextWave",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-04T16:40:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Broken image link",
+    "description": "Product page banner not loading properly",
+    "customer": "Acme Corp",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-05T08:10:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Email not delivered",
+    "description": "Order confirmation emails not being sent",
+    "customer": "BrightMart",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-06T12:30:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Search filter not working",
+    "description": "Category filter does not update search results",
+    "customer": "TrendLine",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-07T15:45:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Security vulnerability",
+    "description": "Outdated library detected in backend services",
+    "customer": "TechNova",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-08T10:00:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Slow page load",
+    "description": "Home page taking more than 5 seconds to load",
+    "customer": "NextWave",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-09-09T13:55:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Cart item mismatch",
+    "description": "Items disappearing after refresh",
+    "customer": "BrightMart",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-10T09:25:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Translation error",
+    "description": "Incorrect text displayed in French version",
+    "customer": "GlobalShop",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-11T11:50:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Inventory sync issue",
+    "description": "Stock levels not updating across warehouses",
+    "customer": "Acme Corp",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-12T17:15:00Z"
+  }
+]
